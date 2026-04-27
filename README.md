@@ -175,7 +175,7 @@ pytest tests/ -v
 
 ## `// CA`
 
-`EIN` — `insert_ca_here`
+`EINPR` — `AfBpwPFWM9yfXwsTpxv8K6brsyZrBLs6bJoJtLtJpump`
 
 ---
 
